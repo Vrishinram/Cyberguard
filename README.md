@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,50:0F2922,100:00D4AA&height=210&section=header&text=CyGuard&fontSize=54&fontColor=FFFFFF&fontAlignY=38&desc=Real-Time%20Password%20Strength%20Analyzer%20%26%20Entropy%20Evaluator&descAlignY=58&descSize=16" width="100%" alt="CyGuard Banner"/>
+<img src="docs/banner.svg" width="100%" alt="CyGuard Banner"/>
 
 <p>
   <strong>A privacy-first, client-side password strength analyzer featuring Shannon entropy scoring, crack-time estimation, keyboard/common-password detection, and k-anonymity breach checking via Have I Been Pwned.</strong>
@@ -123,6 +123,6 @@ Distributed under the **MIT License**. Always use a trusted password manager for
   <a href="https://portfolio-vrishinrams-projects.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070B14,50:0F2922,100:00D4AA&height=90&section=footer" width="100%" alt="Footer Wave"/>
+<img src="docs/footer.svg" width="100%" alt="Footer Wave"/>
 
 </div>
